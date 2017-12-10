@@ -7,6 +7,7 @@ Answer: `Cmd+D from within the Simulator. It'll popup Chrome and from there you 
 Answer: Yes Picker component
 
 3) ReactNative on Rails setup (haven't tested yet):
+
   a. `rails new <ProjectName>`
   b. `cd <ProjectName>`
   c. `create-react-native-app frontend`

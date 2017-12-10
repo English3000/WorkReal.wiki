@@ -8,15 +8,15 @@ Answer: Yes Picker component
 
 3) ReactNative on Rails setup (haven't tested yet):
 
-  * a. `rails new <ProjectName>`
-  * b. `cd <ProjectName>`
-  * c. `create-react-native-app frontend`
-  * d. Move all non-`.js` files one level, into the <ProjectName> folder
-  * e. `cmd + t` for `crna-entry.js`
-  * f. In this file, `cmd + f` for `_App`. Change the line to
+  * A) `rails new <ProjectName>`
+  * B) `cd <ProjectName>`
+  * C) `create-react-native-app frontend`
+  * D) Move all non-`.js` files one level, into the <ProjectName> folder
+  * E) `cmd + t` for `crna-entry.js`
+  * F) In this file, `cmd + f` for `_App`. Change the line to
  
 ```js
 var _App = require('../../../../frontend/App');
 ```
 
-  * g. `npm start`. Hopefully this works.
+  * G) `npm start`. Hopefully this works.

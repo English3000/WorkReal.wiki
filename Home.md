@@ -12,7 +12,10 @@ Answer: Yes Picker component
   c. `create-react-native-app frontend`
   d. Move all non-`.js` files one level, into the <ProjectName> folder
   e. `cmd + t` for `crna-entry.js`
-  f. In this file, `cmd + f` for `_App`. Change the line to ```js
+  f. In this file, `cmd + f` for `_App`. Change the line to
+ 
+```js
 var _App = require('../../../../frontend/App');
 ```
+
   g. `npm start`. Hopefully this works.

@@ -20,4 +20,5 @@ var _App = require('../../../../frontend/App');
 ```
 
   * G)  `npm start`. Hopefully this works.
-  * H)  If it doesn't, we may need to use [`concurrently`](https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/#concurrently) and set a `"proxy": "http://localhost:3001/"` inside our `/frontend/package.json`.
+  * H)  If it doesn't, we may need to use [`concurrently`](https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/#concurrently) and set a `"proxy": "http://localhost:3001/"` inside our `/frontend/package.json`. ([Second source](https://daveceddia.com/create-react-app-express-backend/) concurs.)
+  * I) [ReactNative on Express](http://rationalappdev.com/api-backend-with-nodejs-express-and-mongodb-for-react-native-apps/)

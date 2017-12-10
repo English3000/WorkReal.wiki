@@ -1,10 +1,10 @@
 ### FAQ
 
 1) How do you debug React Native code while the app is running in the simulator?
-Answer: `Cmd+D from within the Simulator. It'll popup Chrome and from there you can use the Developer Tools.`
+Answer: `Cmd+D` from within the Simulator. It'll popup Chrome and from there you can use the Developer Tools.
 
 2) _Is there dropdown menu functionality? 
-Answer: Yes Picker component_
+Answer: Yes `Picker` component_
 
 3) ReactNative on Rails setup (haven't tested yet):
 
@@ -12,7 +12,7 @@ Answer: Yes Picker component_
   * B)  `cd <ProjectName>`
   * C)  `create-react-native-app frontend`
   * D)  Move all non-`.js` files one level, into the <ProjectName> folder
-  * E)  `cmd + t` for `crna-entry.js`
+  * E)  `Cmd + t` for `crna-entry.js`
   * F)  In this file, `cmd + f` for `_App`. Change the line to
  
 ```js

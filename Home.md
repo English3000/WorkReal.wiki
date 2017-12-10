@@ -8,7 +8,7 @@ Answer: Yes Picker component
 
 3) ReactNative on Rails setup (haven't tested yet):
 
-..a. `rails new <ProjectName>`
+⋅⋅a. `rails new <ProjectName>`
 
   b. `cd <ProjectName>`
 

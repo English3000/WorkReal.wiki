@@ -20,3 +20,4 @@ var _App = require('../../../../frontend/App');
 ```
 
   * G)  `npm start`. Hopefully this works.
+  * H)  If it doesn't, we may need to use [`concurrently`](https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/#concurrently) and set a `"proxy": "http://localhost:3001/"` inside our `/frontend/package.json`.

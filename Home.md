@@ -1,3 +1,39 @@
+### Sample State
+
+```
+{
+  errors: [''],
+
+  session: {
+    currentUser: {
+      id: #, role_ids: [#], //reverse-chronologically
+      follow_ids: [#] //other roles the user has followed
+    }
+  },
+
+  work: { //fetch projects during roles AJAX request
+    roles: {
+      id: #, user_id: #, title: '', location: '', start_date: _, //...other attr's
+      project_ids: [#]
+    },
+    projects: {
+      id: #, role_id: #, project: '', //...other attr's
+      real_ids: [#]
+    },
+  },
+
+  reals: {
+    all_ids: [#],
+    by_id: {
+      #: {
+        id: #, role_id: #, project_id: #, body: #, 
+        truths: #
+      }
+    }
+  }
+}
+```
+
 ### FAQ
 
 1) How do you debug React Native code while the app is running in the simulator?

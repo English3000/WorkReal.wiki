@@ -13,12 +13,16 @@
 
   work: { //fetch projects during roles AJAX request
     roles: {
-      id: #, user_id: #, title: '', location: '', start_date: _, //...other attr's
-      project_ids: [#]
+      #: {
+        id: #, user_id: #, title: '', location: '', start_date: _, //...other attr's
+        project_ids: [#]
+      }
     },
     projects: {
-      id: #, role_id: #, project: '', //...other attr's
-      real_ids: [#]
+      #: {
+        id: #, role_id: #, project: '', //...other attr's
+        real_ids: [#]
+      }
     },
   },
 
@@ -35,6 +39,14 @@
 ```
 
 ### FAQ
+
+0) Resolving a Bug
+
+A. Check if the Expo & Rails servers are running (or kill them & restart them)
+B. Read their error messages (and those in the remote debugger)
+C. Try turning the remote debugger off (if it's open)
+D. Check whether Postgres is on
+E. Delete your repo & clone from GitHub
 
 1) How do you debug React Native code while the app is running in the simulator?
 Answer: `Cmd+D` from within the Simulator. It'll popup Chrome and from there you can use the Developer Tools.

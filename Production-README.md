@@ -20,12 +20,17 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 <hr/>
 
 ## Technologies 
- WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database.
+ WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database. Additional libraries include Google Maps and Axios.
+
+<hr/>
+
+## Challenges
+ Learning an entirely new ecosystem in React-Native proved to be quite challenging. Connecting the backend and the frontend required an outside library `Axios`. 
+
 
 <hr/>
 
 
 
 
-List of techs/languages/plugins/APIs used 
 Technical implementation details for anything worth mentioning Basically anything you had to stop and think about before building Snippets or links to see code for these (make sure it looks good) Screenshots of anything related that looks cool (make sure these link to the live site if applicable) To-dos/future features

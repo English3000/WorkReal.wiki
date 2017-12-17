@@ -20,7 +20,10 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 <hr/>
 
 ## Technologies 
- WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database. Additional libraries include Google Maps and Axios.
+ WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database. 
+
+Google Maps API was used to display `Reals` that are near the user.
+ 
 
 
 <hr/>

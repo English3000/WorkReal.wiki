@@ -28,8 +28,7 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 ## Challenges
  Learning an entirely new ecosystem in React-Native proved to be quite challenging. 
 Connecting the backend and the frontend required an outside library `Axios`. 
-User authentication relies on the storage of an internal session_token on the mobile device. Storing a session_token on the mobile device required the usage of AsyncStorage
-
+User authentication relies on the storage of an internal session_token on the mobile device through AsyncStorage
 
 <hr/>
 

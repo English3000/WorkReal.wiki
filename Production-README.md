@@ -22,7 +22,7 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 ## Technologies 
  WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database. 
 
-Google Maps API was used to display `Reals` that are near the user.
+Google Maps API was used to display `Reals` near the user.
 <br/>
 `Green - Current User`
 `Red - other users`

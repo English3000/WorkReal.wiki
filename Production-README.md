@@ -24,7 +24,7 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 
 Google Maps API was used to display `Reals` near the user.
 <br/>
-`Green - Current User`
+`Green - Current User` <br/>
 `Red - other users`
 
 ![](https://puu.sh/yIyeA/77dee50f01.png)

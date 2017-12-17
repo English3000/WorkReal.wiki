@@ -6,6 +6,8 @@ Link to live site
 A couple sentences to describe the project 
 <hr/>
 
+## Introduction
+
 Have you ever wanted to describe your work experiences, but couldn't find an audience? 
 
 Worry no more, WorkReal is the solution for your deepest desires.

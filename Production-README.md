@@ -22,10 +22,13 @@ WorkReal is a way to get a feel for how your work compares with others in simila
 ## Technologies 
  WorkReal is implemented with a React Native/Redux frontend and a Ruby on Rails backend, along with Postgresql database. Additional libraries include Google Maps and Axios.
 
+
 <hr/>
 
 ## Challenges
- Learning an entirely new ecosystem in React-Native proved to be quite challenging. Connecting the backend and the frontend required an outside library `Axios`. 
+ Learning an entirely new ecosystem in React-Native proved to be quite challenging. 
+Connecting the backend and the frontend required an outside library `Axios`. 
+User authentication relies on the storage of an internal session_token on the mobile device. Storing a session_token on the mobile device required the usage of AsyncStorage
 
 
 <hr/>
